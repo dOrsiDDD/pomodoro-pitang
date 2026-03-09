@@ -18,7 +18,6 @@ Aplicação simples de **Pomodoro** feita em **React + TypeScript + TailwindCSS*
   bun dev
   ```
 
-Se preferir outro gerenciador de pacotes (npm, pnpm, yarn), adapte os comandos conforme o lockfile do projeto.
 
 ### Estrutura principal
 
